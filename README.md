@@ -12,32 +12,28 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<div align="center">
+# Hey there, I'm Renie 🐻
+[![FRC 2046](https://img.shields.io/badge/FRC_2046-181717?style=for-the-badge&logo=data%3Aimage%2Fjpeg%3Bbase64%2C%2F9j%2F4AAQSkZJRgABAQAAAQABAAD%2F2wBDAAMCAgICAgMCAgIDAwMDBAYEBAQEBAgGBgUGCQgKCgkICQkKDA8MCgsOCwkJDRENDg8QEBEQCgwSExIQEw8QEBD%2F2wBDAQMDAwQDBAgEBAgQCwkLEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBD%2FwAARCAAQABADAREAAhEBAxEB%2F8QAFwAAAwEAAAAAAAAAAAAAAAAAAQIECP%2FEACEQAAEEAQUBAQEAAAAAAAAAAAIBAwQGBQcIERIhABMU%2F8QAGQEAAQUAAAAAAAAAAAAAAAAAAAECAwQH%2F8QAJhEAAgIBAwMEAwEAAAAAAAAAAQIDEQQFEiEAMUEGByJhExRS8P%2FaAAwDAQACEQMRAD8AyxtQ221LVSq2K4ag4woVcg4eXCjZmVKcZjt2BwkWJ2JpFJWRa5J3twAqoKpcl1%2ByL3B9a5mgZWPhaa26dnVigALGAcSVuIG4twlfI80OL6v4mMsqln7V3%2B%2FHR3T7aatpdSazdKDjf78DLwsWBkc1DlOPRjsbaoUrqrqIqMG12VrpyBKheoo9VPQPrbL17OycDUW2TLIzLGwAYQHhL2kjeG4e%2BQK45voysZYlDJ2rv9%2Bep9oepGn%2BJxdkomctjdGzlpw0rBlYZzYysa5DcejuoD8Z0kZUxBuU2Jn5xIRPOOfpvcPRdRyZcfUYIf2IoHWT8S%2FGTcFdbV1G6iWRiB%2FBPN10mJIgBQmiRV%2BP936fdtqNp7Or9X07wltZvecquHj4VqwY9oYmNZiC8%2B6osxmVVn9CA47RGPiCwqe88o32%2B0XUYcjI1OeE40U7mQxMS0hYqq2zsN1Ah2APlvFUTLkQgIDZAq%2FHX%2F%2FZ)](https://github.com/bear-metal-2046)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=50&pause=100&color=89b4fa&center=true&vCenter=true&width=435&lines=Renie+J.)](https://git.io/typing-svg)
+Bear Metal Programming Lead
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=30&pause=100&color=89b4fa&center=true&vCenter=true&width=435&lines=Programmer;Leader;FRC+Student)](https://git.io/typing-svg)
+## Fun Facts
+- 🟡 &nbsp; Rookie FRC Season: Rebuilt 2026
+- 🔭 &nbsp; I’m currently working on a [ray tracer](https://github.com/reniejoshi/ray-tracer) in Rust
+- 🤝 &nbsp; I’m looking to collaborate on [2046 MoSim mod](https://github.com/reniejoshi/MoSimBuilder2046)
+- 💬 &nbsp; Ask me about anything FRC related, I am happy to help
+- 📁 &nbsp; Check out my [portfolio](https://github.com/reniejoshi/reniejoshi.github.io)
+- 💀 &nbsp; When I am not coding, I doom scroll on [Chief Delphi](https://www.chiefdelphi.com/u/renie/summary)
 
-I’m currently learning robotics programming in Java with Bear Metal 2046 and leading internal web dev projects.
+## Languages and Tools I Know
+<img src="https://skillicons.dev/icons?i=java,py,c,cpp,js,ts,react,arduino,raspberrypi" alt="Java, Python, C, C++, JavaScript, TypeScript, React, Arduino, Raspberry Pi" />
 
-## Favorite Tools <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Briefcase.webp" alt="Briefcase" width="25" height="25" />
-<img src="https://skillicons.dev/icons?i=java,py,c,cpp,html,css,js,ts,react,vite,vercel,pnpm,arduino,raspberrypi,git,github,vscode,idea,androidstudio,windows" alt="Favorite Tools" />
-
-## Currently Learning <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Animals%20and%20Nature/Seedling.webp" alt="Seedling" width="25" height="25" />
-<img src="https://skillicons.dev/icons?i=blender,dart,flutter,rust,unity,linux,kali" alt="Currently Learning" />
-<a href="https://cachyos.org/" target="_blank">
+## Languages and Tools I'm Learning
+<img src="https://skillicons.dev/icons?i=blender,dart,flutter,rust,unity,tensorflow,figma" alt="Blender, Dart, Flutter, Rust, Unity, TensorFlow, Figma" />
+<!-- <a href="https://cachyos.org/" target="_blank">
   <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/cachyos.svg" alt="CachyOS" width="48" height="48" />
-</a>
+</a> -->
 
-## GitHub Stats <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Bar%20Chart.webp" alt="📊" width="25" height="25" />
+## GitHub Stats
 
-<div align="center">
-
- <a href="https://github-stats-extended.vercel.app/api?username=reniejoshi&rank_icon=default&hide_rank=true&custom_title=GitHub%20Stats&show_icons=true&include_all_commits=true&theme=catppuccin_mocha">
-    <img src="https://github-stats-extended.vercel.app/api?username=reniejoshi&rank_icon=default&hide_rank=true&custom_title=GitHub%20Stats&show_icons=true&include_all_commits=true&theme=catppuccin_mocha" alt="GitHub Stats" height="165" />
-  </a>
-   <a href="https://github-stats-extended.vercel.app/api/top-langs?username=reniejoshi&layout=compact&hide_values=true&theme=catppuccin_mocha">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=reniejoshi&layout=compact&hide_values=true&theme=catppuccin_mocha" alt="Top Langs" height="165" />
-  </a>
-
-</div>
+<img src="https://github-stats-extended.vercel.app/api?username=reniejoshi&rank_icon=default&hide_rank=true&custom_title=GitHub%20Stats&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true&hide_title=true&title_color=FDB913&icon_color=FDB913&text_color=e6edf3" alt="GitHub Stats" height="165" /> <img src="https://github-stats-extended.vercel.app/api/top-langs?username=reniejoshi&&layout=compact&theme=transparent&hide_border=true&title_color=FDB913&icon_color=FDB913&text_color=e6edf3" alt="Top Langs" height="165" />
