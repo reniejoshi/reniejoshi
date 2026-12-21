@@ -29,7 +29,7 @@ Bear Metal Programming Lead
 <img src="https://skillicons.dev/icons?i=java,py,c,cpp,js,ts,react,arduino,raspberrypi" alt="Java, Python, C, C++, JavaScript, TypeScript, React, Arduino, Raspberry Pi" />
 
 ## Languages and Tools I'm Learning
-<img src="https://skillicons.dev/icons?i=,rust" alt="Rust" />
+<img src="https://skillicons.dev/icons?i=rust" alt="Rust" />
 <!-- Wishlist tools: blender,dart,flutter,tensorflow,unity,flutter,figma -->
 <!-- <a href="https://cachyos.org/" target="_blank">
   <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/cachyos.svg" alt="CachyOS" width="48" height="48" />
